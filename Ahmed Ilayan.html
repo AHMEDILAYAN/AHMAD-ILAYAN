@@ -1,0 +1,242 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ahmed Ilayan</title>
+<meta name="claude:search" content="Personal portfolio of Ahmed Ilayan, a computer engineering student interested in cybersecurity, networking, AI and embedded systems. Dark, gold-accented single page with an animated network background, an interactive binary adder, experience, projects, certifications and contact links.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: split hero over a live network, then quiet editorial sections; one interactive circuit */
+:root{color-scheme:dark;--bg:#070910;--panel:#0d111c;--line:#242b3d;--gold:#d6b06a;--gold-hi:#f4ddaa;--fg:#ece8df;--dim:#9aa1b4;
+--d:"Cormorant Garamond",Georgia,serif;--b:Manrope,system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.75 var(--b)}
+*{box-sizing:border-box}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(7,9,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:14px;align-items:center}
+.mark{display:flex;align-items:center;gap:10px;font:600 1.35rem var(--d);color:var(--gold-hi);letter-spacing:.04em;white-space:nowrap}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-size:.82rem;color:var(--dim)}
+nav a:hover{color:var(--gold-hi)}
+header{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+header .w{position:relative;padding-block:110px 100px}
+.status{display:inline-flex;align-items:center;gap:10px;font:400 .78rem var(--m);color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:var(--panel)}
+.status i{width:8px;height:8px;border-radius:50%;background:#62d39a;box-shadow:0 0 10px #62d39a}
+h1{font:500 clamp(3.6rem,13vw,9rem)/.92 var(--d);margin:28px 0 20px;letter-spacing:-.01em}
+h1 em{display:block;background:linear-gradient(100deg,#a87f3c,#f8e6b8 45%,#c79c52 70%,#f4ddaa);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s ease-in-out infinite alternate;padding-bottom:.08em}
+@keyframes shine{to{background-position:100% 0}}
+.lead{max-width:54ch;font-size:1.08rem;color:#c4c8d4;font-weight:300}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{border:1px solid var(--gold);border-radius:2px;padding:12px 24px;font:500 .9rem var(--b);color:var(--gold-hi);background:rgba(7,9,16,.6);cursor:pointer;transition:.25s}
+.btn:hover{box-shadow:0 0 26px rgba(214,176,106,.3);transform:translateY(-2px)}
+.btn.solid{background:linear-gradient(110deg,#c29a52,#f1d9a4);color:#14100a;border-color:transparent;font-weight:700}
+section{padding-block:88px 0;scroll-margin-top:50px}
+h2{font:500 clamp(2.2rem,6vw,3.4rem)/1.1 var(--d);margin:0 0 8px;color:var(--fg)}
+.sub{color:var(--dim);margin:0 0 36px;max-width:60ch}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.two>*{min-width:0}
+dl{margin:0;border-top:1px solid var(--gold)}
+dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--dim)}dd{margin:0;text-align:right}
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 38px 30px}
+.job::before{content:"";position:absolute;left:-6px;top:9px;width:11px;height:11px;background:var(--bg);border:1px solid var(--gold);transform:rotate(45deg)}
+.job.now::before{background:var(--gold);box-shadow:0 0 16px var(--gold)}
+.when{font:400 .76rem var(--m);color:var(--gold)}
+h3{font:600 1.6rem/1.25 var(--d);margin:4px 0 6px}
+.job p,.card p{margin:0;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);background:linear-gradient(160deg,#111727,#0a0d16);padding:28px;transition:border-color .3s,transform .3s;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(280px circle at var(--x,-300px) var(--y,-300px),rgba(214,176,106,.13),transparent 70%);pointer-events:none}
+.card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.tags li{font:400 .74rem var(--m);border:1px solid var(--line);padding:4px 10px;color:#c9cddb}
+.skill{display:grid;grid-template-columns:190px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line);align-items:center}
+.skill h3{margin:0;color:var(--gold-hi)}.skill .tags{margin:0}
+.lab{border:1px solid var(--line);background:var(--panel);padding:28px}
+.row{display:grid;grid-template-columns:70px repeat(5,minmax(0,1fr));gap:8px;align-items:center;margin-bottom:10px;max-width:520px;font:400 .85rem var(--m);color:var(--dim)}
+.bit{font:600 1.15rem var(--m);height:48px;border:1px solid var(--line);background:var(--bg);color:var(--dim);cursor:pointer;display:grid;place-items:center;padding:0;transition:.2s}
+.bit.on{border-color:var(--gold);color:#14100a;background:var(--gold);box-shadow:0 0 16px rgba(214,176,106,.45)}
+span.bit{cursor:default}
+.eq{font:400 1rem var(--m);color:var(--gold-hi);margin:18px 0 0}
+.certs{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.certs li{break-inside:avoid;display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.certs small{font:400 .74rem var(--m);color:var(--gold);white-space:nowrap}
+.contact{text-align:center;margin-top:100px;padding-block:80px 60px;border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 0,rgba(214,176,106,.14),transparent 65%)}
+.contact .cta{justify-content:center}
+.mail{font:400 clamp(.9rem,3.6vw,1.25rem) var(--m);color:var(--gold-hi);user-select:all;overflow-wrap:anywhere}
+footer{color:var(--dim);font-size:.8rem;margin-top:60px}
+@media(max-width:720px){.two,.grid{grid-template-columns:minmax(0,1fr)}.certs{columns:1}.skill{grid-template-columns:minmax(0,1fr);gap:10px}header .w{padding-block:70px 64px}.lab{padding:18px}.row{grid-template-columns:48px repeat(5,minmax(0,1fr));gap:5px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+#log{width:100%;height:220px;background:var(--bg);color:var(--dim);border:1px solid var(--line);padding:12px;font:400 .74rem/1.7 var(--m);white-space:pre;resize:vertical}
+.lab .cta{margin-top:16px}
+#res{white-space:pre-wrap;overflow-wrap:anywhere;font:400 .85rem var(--m);color:var(--gold-hi);margin:18px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links .btn{padding:8px 14px;font:400 .8rem var(--m)}
+.links .btn[aria-pressed="true"]{border-color:var(--line);color:var(--dim);text-decoration:line-through}
+#table{overflow-x:auto;font:400 .82rem/1.9 var(--m);color:var(--gold-hi);margin:20px 0 0}
+</style>
+
+<nav><div class="w"><a class="mark" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M17 2 32 17 17 32 2 17Z"/><path d="M11 21 17 11 23 21Z"/><g fill="currentColor"><circle cx="17" cy="11" r="2.2"/><circle cx="11" cy="21" r="2.2"/><circle cx="23" cy="21" r="2.2"/></g></svg>Ahmed Ilayan</a><ul>
+<li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li>
+</ul></div></nav>
+
+<header id="top"><canvas id="net" aria-hidden="true"></canvas><div class="w">
+<span class="status"><i></i>Available for part-time and junior roles</span>
+<h1>Ahmed<em>Ilayan</em></h1>
+<p class="lead">Computer Engineering student at the University of Jordan. I work where hardware, networks and intelligent software meet, with a focus on cybersecurity, AI and embedded systems.</p>
+<div class="cta"><a class="btn solid" href="#contact">Get in touch</a><a class="btn" href="#projects">See my work</a></div>
+</div></header>
+
+<main class="w">
+<section id="about" class="two">
+<div><h2>Engineering from the gate up</h2>
+<p class="sub">I like knowing how a system works all the way down, from logic gates and assembly to the network it talks over. I keep building that through university, labs, certifications and self-study, and I'm currently taking Cisco's CCNA course.</p></div>
+<dl><div><dt>Based in</dt><dd>Amman, Jordan</dd></div><div><dt>Degree</dt><dd>B.Sc. Computer Engineering</dd></div><div><dt>Now studying</dt><dd>Cisco CCNA</dd></div><div><dt>Arabic</dt><dd>Native</dd></div><div><dt>English</dt><dd>Fluent</dd></div></dl>
+</section>
+
+<section id="experience"><h2>Experience</h2><p class="sub">Training, internships and study so far.</p>
+<div class="tl">
+<div class="job now"><span class="when">IN PROGRESS</span><h3>CCNA Course, Cisco</h3><p>Building networking foundations through the Cisco Certified Network Associate curriculum.</p></div>
+<div class="job"><span class="when">JUN 2026 – OCT 2026 · REMOTE</span><h3>AI Intern, FlyRank AI</h3><p>Four months focused on AI marketing and practical applications of AI, supporting AI-driven marketing initiatives in an international remote team.</p></div>
+<div class="job"><span class="when">DEC 2024 – MAR 2025 · REMOTE</span><h3>Advanced Data Analytics, Correlation One</h3><p>Intensive training through Training and Competitions, applying analytics concepts in practical activities and competitions.</p></div>
+<div class="job"><span class="when">CURRENTLY ENROLLED</span><h3>University of Jordan</h3><p>Bachelor of Computer Engineering.</p></div>
+</div></section>
+
+<section id="projects"><h2>Selected projects</h2><p class="sub">Academic and personal work.</p>
+<div class="grid">
+<article class="card"><h3>SSH Login Log Analyzer</h3><p>A Python tool that flags likely brute-force attempts in Linux SSH logs and warns when a login succeeds afterwards. Try it below.</p><ul class="tags"><li>Python</li><li>Log analysis</li><li>Unit tests</li></ul></article>
+<article class="card"><h3>Small Company Network</h3><p>A Packet Tracer lab with three VLANs, inter-VLAN routing, DHCP and an access list that isolates guests.</p><ul class="tags"><li>In progress</li><li>Cisco IOS</li><li>VLANs</li><li>ACL</li></ul></article>
+<article class="card"><h3>Logic Circuit Design and Simulation</h3><p>Designed and simulated digital circuits with logic gates and Boolean algebra, covering arithmetic and logic operations, circuit minimization and sequential systems.</p><ul class="tags"><li>Boolean algebra</li><li>Digital systems</li></ul></article>
+<article class="card"><h3>Network Security and Endpoint Labs</h3><p>Applied endpoint security concepts in lab environments, simulated basic vulnerability scanning and explored network defense.</p><ul class="tags"><li>Endpoint security</li><li>Vulnerability scanning</li></ul></article>
+<article class="card"><h3>Network Routing Simulator</h3><p>Computes routing tables with Dijkstra's algorithm, as OSPF does, and reroutes when a link fails. Try it below.</p><ul class="tags"><li>Java</li><li>Dijkstra</li><li>OOP</li><li>Tests</li></ul></article>
+<article class="card"><h3>File Integrity Monitor</h3><p>Detects added, removed and modified files using SHA-256, with an HMAC-signed baseline that exposes tampering.</p><ul class="tags"><li>Python</li><li>Cybersecurity</li><li>HMAC</li><li>Unit tests</li></ul></article>
+</div></section>
+
+<section id="routing"><h2>Break the network</h2><p class="sub">A browser version of the routing simulator. Take a link down and watch router A find a new path. Numbers are link costs.</p>
+<div class="lab"><div class="links" id="links"></div><pre id="table" aria-live="polite"></pre></div></section>
+
+<section id="analyzer"><h2>Try the log analyzer</h2><p class="sub">A browser version of the Python tool. It flags an address after 5 failed logins within 10 minutes. The log below is made-up sample data.</p>
+<div class="lab"><textarea id="log" aria-label="SSH log" spellcheck="false">Dec 29 10:00:00 server sshd[1200]: Failed password for root from 203.0.113.45 port 50022 ssh2
+Dec 29 10:00:07 server sshd[1200]: Failed password for admin from 203.0.113.45 port 50022 ssh2
+Dec 29 10:00:14 server sshd[1200]: Failed password for invalid user test from 203.0.113.45 port 50022 ssh2
+Dec 29 10:00:21 server sshd[1200]: Failed password for root from 203.0.113.45 port 50022 ssh2
+Dec 29 10:00:28 server sshd[1200]: Failed password for invalid user oracle from 203.0.113.45 port 50022 ssh2
+Dec 29 10:00:35 server sshd[1200]: Failed password for root from 203.0.113.45 port 50022 ssh2
+Dec 29 10:01:10 server sshd[1200]: Accepted password for root from 203.0.113.45 port 50022 ssh2
+Dec 29 10:05:00 server sshd[1200]: Failed password for ahmed from 198.51.100.7 port 50022 ssh2
+Dec 29 10:05:09 server sshd[1200]: Failed password for ahmed from 198.51.100.7 port 50022 ssh2
+Dec 29 10:05:18 server sshd[1200]: Failed password for ahmed from 198.51.100.7 port 50022 ssh2
+Dec 29 10:05:27 server sshd[1200]: Failed password for ahmed from 198.51.100.7 port 50022 ssh2
+Dec 29 10:05:36 server sshd[1200]: Failed password for ahmed from 198.51.100.7 port 50022 ssh2
+Dec 29 10:12:00 server sshd[1200]: Failed password for sara from 192.0.2.10 port 50022 ssh2
+Dec 29 10:12:20 server sshd[1200]: Accepted password for sara from 192.0.2.10 port 50022 ssh2
+</textarea>
+<div class="cta"><button class="btn solid" id="run" type="button">Analyze log</button></div>
+<pre id="res" aria-live="polite"></pre></div></section>
+
+<section id="lab"><h2>Try the circuit</h2><p class="sub">A 4-bit binary adder. Flip the bits of A and B and watch the carry ripple into the sum.</p>
+<div class="lab">
+<div class="row" id="rc"><span>Carry</span></div>
+<div class="row" id="ra"><span>A</span><span></span></div>
+<div class="row" id="rb"><span>B</span><span></span></div>
+<div class="row" id="rs"><span>Sum</span></div>
+<p class="eq" id="eq" aria-live="polite"></p>
+</div></section>
+
+<section id="skills"><h2>Technical skills</h2><p class="sub">The tools and subjects I work with.</p>
+<div class="skill"><h3>Programming</h3><ul class="tags"><li>Python (intermediate)</li><li>Java (OOP)</li><li>MIPS assembly</li><li>RISC-V assembly</li></ul></div>
+<div class="skill"><h3>Cybersecurity</h3><ul class="tags"><li>Endpoint security</li><li>Network security fundamentals</li><li>Vulnerability scanning</li></ul></div>
+<div class="skill"><h3>Data and AI</h3><ul class="tags"><li>Data analytics</li><li>AI fundamentals</li><li>Data processing automation</li><li>AI marketing</li></ul></div>
+<div class="skill"><h3>Hardware</h3><ul class="tags"><li>Logic circuit design</li><li>Digital systems</li><li>Hardware troubleshooting</li></ul></div>
+<div class="skill"><h3>Professional</h3><ul class="tags"><li>Problem solving</li><li>Analytical thinking</li><li>Technical documentation</li></ul></div>
+</section>
+
+<section id="certificates"><h2>Certifications</h2><p class="sub">You can also find me on Credly, linked below.</p>
+<ul class="certs">
+<li>Google Analytics Certification<small>2026</small></li>
+<li>Python Intermediate, SoloLearn<small>DEC 2025</small></li>
+<li>Endpoint Security, Cisco<small>NOV 2025</small></li>
+<li>Computer Hardware Basics, Cisco<small>NOV 2025</small></li>
+<li>Introduction to Modern AI, Cisco<small>MAY 2025</small></li>
+<li>Advanced Data Analytics, Cisco (Tech for Jobs)<small></small></li>
+<li>Introduction to Cybersecurity, Cisco<small>2024</small></li>
+<li>Introduction to Data Science, Cisco<small>2024</small></li>
+</ul></section>
+</main>
+
+<div id="contact" class="contact"><div class="w">
+<h2>Let's build something</h2>
+<p class="sub" style="margin-inline:auto">I'm looking for part-time and junior roles in IT support, networking and cybersecurity, and I'm open to software, embedded, AI and data work.</p>
+<div class="mail" id="mail">ahmedwail632005@gmail.com</div>
+<div class="cta"><button class="btn solid" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/ahmedilayan" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://www.credly.com/users/ahmed-ilayan" target="_blank" rel="noopener">Credly</a></div>
+<footer>© 2026 Ahmed Wail Ahmed Ilayan · Amman, Jordan</footer>
+</div></div>
+
+<script>
+const A=[0,1,0,1],B=[0,0,1,1],out=[];
+const cell=(r,t)=>{const e=document.createElement(t);e.className="bit";if(t==="button")e.type="button";document.getElementById(r).appendChild(e);return e};
+const paint=(e,v)=>{e.textContent=v;e.classList.toggle("on",!!v)};
+const C=[0,1,2,3,4].map(()=>cell("rc","span"));
+[["ra",A],["rb",B]].forEach(([r,arr])=>arr.forEach((_,i)=>{const b=cell(r,"button");const show=()=>{paint(b,arr[i]);b.setAttribute("aria-label",r[1].toUpperCase()+" bit "+(3-i)+": "+arr[i])};b.onclick=()=>{arr[i]^=1;show();add()};show()}));
+const S=[0,1,2,3,4].map(()=>cell("rs","span"));
+function add(){let c=0;const s=[0,0,0,0,0],k=[0,0,0,0,0];for(let i=3;i>=0;i--){k[i+1]=c;const t=A[i]+B[i]+c;s[i+1]=t&1;c=t>>1}s[0]=c;k[0]=c;
+s.forEach((v,i)=>paint(S[i],v));k.forEach((v,i)=>paint(C[i],v));
+const n=a=>parseInt(a.join(""),2);document.getElementById("eq").textContent=`${n(A)} + ${n(B)} = ${n(s)}`}
+add();
+
+document.getElementById("copy").onclick=e=>{const b=e.currentTarget,m=document.getElementById("mail");
+const sel=()=>{getSelection().selectAllChildren(m);b.textContent="Email selected"};
+try{navigator.clipboard.writeText(m.textContent).then(()=>b.textContent="Email copied",sel)}catch(x){sel()}};
+
+document.querySelectorAll(".card").forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty("--x",e.clientX-r.left+"px");c.style.setProperty("--y",e.clientY-r.top+"px")});
+
+const cv=document.getElementById("net"),g=cv.getContext("2d"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let W,H,N=[],P=[],mx=-999,my=-999;
+function size(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+N=Array.from({length:Math.min(80,W*H/11000|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}));P=[];draw()}
+function draw(){g.clearRect(0,0,W,H);const L=[];
+for(const a of N){if(!still){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}}
+const fade=x=>W>720?.2+.8*Math.min(1,x/W*1.3):.35;
+for(let i=0;i<N.length;i++){const a=N[i];for(let j=i+1;j<N.length;j++){const b=N[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){L.push([a,b]);g.strokeStyle=`rgba(214,176,106,${(1-d/130)*.45*fade(a.x)})`;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}}
+const dm=Math.hypot(a.x-mx,a.y-my);if(dm<180){g.strokeStyle=`rgba(244,221,170,${1-dm/180})`;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(mx,my);g.stroke()}
+g.fillStyle=`rgba(244,221,170,${.8*fade(a.x)})`;g.beginPath();g.arc(a.x,a.y,1.8,0,7);g.fill()}
+if(!still&&L.length&&P.length<10&&Math.random()<.05){const [a,b]=L[Math.random()*L.length|0];P.push({a,b,t:0})}
+P=P.filter(p=>(p.t+=.012)<1);for(const p of P){g.fillStyle="#fff3d2";g.shadowColor="#d6b06a";g.shadowBlur=12;g.beginPath();g.arc(p.a.x+(p.b.x-p.a.x)*p.t,p.a.y+(p.b.y-p.a.y)*p.t,2.6,0,7);g.fill();g.shadowBlur=0}}
+const hd=document.getElementById("top");
+hd.onpointermove=e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top};hd.onpointerleave=()=>{mx=my=-999};
+let pw=0;addEventListener("resize",()=>{if(innerWidth!==pw){pw=innerWidth;size()}});pw=innerWidth;size();
+if(!still)(function loop(){draw();requestAnimationFrame(loop)})();
+
+/* analyzer-start */
+function analyze(text,threshold=5,windowMin=10){
+const re=/^(\w{3})\s+(\d{1,2}) (\d\d):(\d\d):(\d\d) \S+ sshd\[\d+\]: (Failed|Accepted) \S+ for (?:invalid user )?(\S+) from (\S+) port \d+/;
+const M="JanFebMarAprMayJunJulAugSepOctNovDec",ev=[];
+for(const line of text.split("\n")){const m=re.exec(line);if(m)ev.push({t:Date.UTC(2000,M.indexOf(m[1])/3,+m[2],+m[3],+m[4],+m[5]),r:m[6],u:m[7],ip:m[8]})}
+ev.sort((a,b)=>a.t-b.t);const ips=new Map();
+for(const e of ev){let i=ips.get(e.ip);if(!i)ips.set(e.ip,i={ip:e.ip,failed:0,users:new Set(),recent:[],flagged:false,breached:false});
+if(e.r==="Failed"){i.failed++;i.users.add(e.u);i.recent=i.recent.filter(t=>e.t-t<=windowMin*60000);i.recent.push(e.t);if(i.recent.length>=threshold)i.flagged=true}
+else if(i.flagged)i.breached=true}
+return{events:ev.length,found:[...ips.values()].filter(i=>i.flagged).sort((a,b)=>b.failed-a.failed||(a.ip<b.ip?-1:1))}}
+/* analyzer-end */
+const run=()=>{const r=analyze(document.getElementById("log").value);
+document.getElementById("res").textContent=!r.events?"No SSH login lines recognized.":!r.found.length?"No suspicious IP addresses found.":r.found.map(i=>`${i.ip}: ${i.failed} failed logins, users tried: ${[...i.users].sort().join(", ")}`+(i.breached?"\n  WARNING: a login from this address succeeded afterwards":"")).join("\n")};
+document.getElementById("run").onclick=run;run();
+
+/* routing-start */
+const LINKS=[["A","B",4],["A","C",2],["C","B",1],["B","D",5],["C","D",8],["C","E",10],["D","E",2]];
+function routes(down){const R="ABCDE",cost={A:0},path={A:["A"]},left=new Set(R);
+while(left.size){let u=null;for(const r of left)if(r in cost&&(u===null||cost[r]<cost[u]))u=r;if(u===null)break;left.delete(u);
+LINKS.forEach(([a,b,w],i)=>{if(down.has(i))return;const v=a===u?b:b===u?a:null;if(v&&(!(v in cost)||cost[u]+w<cost[v])){cost[v]=cost[u]+w;path[v]=[...path[u],v]}})}
+return{cost,path}}
+/* routing-end */
+const down=new Set();
+function table(){const{cost,path}=routes(down);document.getElementById("table").textContent=["Dest  Next  Cost  Path",...[..."BCDE"].map(r=>r in cost?`${r.padEnd(6)}${path[r][1].padEnd(6)}${String(cost[r]).padEnd(6)}${path[r].join(" > ")}`:`${r.padEnd(6)}unreachable`)].join("\n")}
+LINKS.forEach(([a,b,w],i)=>{const btn=document.createElement("button");btn.type="button";btn.className="btn";btn.textContent=`${a}-${b} (${w})`;btn.setAttribute("aria-pressed","false");
+btn.onclick=()=>{down.has(i)?down.delete(i):down.add(i);btn.setAttribute("aria-pressed",down.has(i));table()};document.getElementById("links").appendChild(btn)});
+table();
+</script>
+
+</body></html>
